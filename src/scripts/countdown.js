@@ -1,4 +1,5 @@
-const date = new Date("2026-11-12T17:00:00Z").getTime();
+const openDate = new Date("2026-11-26T23:59:59Z").getTime();
+const date = new Date("2026-11-28T19:59:59Z").getTime();
 
 const title = document.getElementById("title");
 const button = document.getElementById("button");
@@ -10,15 +11,26 @@ const minuteCount = document.getElementById("minutes-count");
 const secondCount = document.getElementById("seconds-count");
 
 announcement.style.display = "none";
-timer.style.display = "flex";
+timer.style.display = "none";
 
 const update = () => {
-    const distance = date - new Date().getTime();
+    const now = new Date().getTime();
+
+    if (now < openDate) return;
+
+    announcement.style.display = "none";
+    timer.style.display = "flex";
+    title.innerHTML = "VOTING OPENING IN";
+    button.style.display = "none";
+
+    const distance = date - now;
 
     if (distance < 0) {
-        title.innerHTML = "NOMINATIONS ARE OPEN!";
-        timer.style.display = "none";
+        title.innerHTML = "VOTING IS NOW OPEN!";
         button.style.display = "block";
+        timer.style.display = "none";
+        button.textContent = "Vote Here";
+        button.href = "/vote";
         clearInterval(interval);
     } else {
         const days = Math.floor(distance / (1000 * 60 * 60 * 24));
