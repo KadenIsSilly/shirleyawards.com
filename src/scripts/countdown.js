@@ -1,5 +1,5 @@
 const openDate = new Date("2026-11-26T23:59:59Z").getTime();
-const date = new Date("2026-11-28T19:59:59Z").getTime();
+const date = new Date("2026-11-28T20:30:00Z").getTime();
 
 const title = document.getElementById("title");
 const button = document.getElementById("button");
