@@ -10,12 +10,12 @@
             "destination": "/src/pages/about.html"
         },
         {
-            "source": "/vote",
-            "destination": ""
-        },
-        {
             "source": "/nominate",
             "destination": "https://forms.gle/JNN36KQHacw4893g6"
+        },
+        {
+            "source": "/vote",
+            "destination": "/src/pages/vote.html"
         },
         {
             "source": "/categories",

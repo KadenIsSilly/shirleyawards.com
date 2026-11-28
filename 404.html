@@ -81,8 +81,8 @@
 
             <nav>
                 <a href="/about">ABOUT</a>
-                <p id="vote-text">NOMINATE</p>
-                <a id="categories-link" href="/categories" style="display: none;">CATEGORIES</a>
+                <p id="vote-link">VOTE</p>
+                <a id="categories-link" href="/categories" style="display: block;">CATEGORIES</a>
                 <div class="dropdown">
                     <button>
                         Winners
@@ -96,6 +96,7 @@
                         <a href="/winners/2022">2022 Winners</a>
                     </div>
                 </div>
+                <a id="login-link" href="https://api.shirleyawards.com/auth/twitch">LOG IN</a>
             </nav>
 
             <a class="icon" onclick="toggleMenu()"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -132,7 +133,7 @@
         <!--------------->
         <script defer="" src="/_vercel/insights/script.js"></script>
         <script src="/src/scripts/update-link.js"></script>
-        <script src="/src/scripts/burger-menu.js"></script>
+        <script src="/src/scripts/header.js"></script>
         <script src="/src/scripts/current-year.js"></script>
     </body>
 </html>
