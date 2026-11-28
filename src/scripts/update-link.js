@@ -1,5 +1,5 @@
 (() => {
-    const date = new Date("2026-11-28T19:59:59Z").getTime();
+    const date = new Date("2026-11-28T20:30:00Z").getTime();
 
     const text = document.getElementById("vote-link");
     const categories = document.getElementById("categories-link");
