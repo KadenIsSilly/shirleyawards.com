@@ -106,14 +106,14 @@ main .category-card .choice {
     flex-direction: column;
     align-items: center;
     max-width: 451px;
-    color: var(--accent-dimmed);
+    color: var(--subtext);
     cursor: pointer;
     user-select: none;
     transition: color 0.2s ease-in-out;
 }
 
 main .category-card .choice:hover {
-    color: var(--subtext);
+    color: #fde69bd3;
 }
 
 main .category-card .choice:has(input:checked) {
@@ -143,6 +143,7 @@ main .category-card .choice img {
 
 main .category-card .choice:hover img {
     opacity: 0.8;
+    filter: saturate(1);
 }
 
 main .category-card .choice:has(input:checked) img {
