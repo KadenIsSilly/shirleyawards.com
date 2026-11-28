@@ -179,6 +179,13 @@ main .bottom .status {
     color: var(--subtext);
 }
 
+@media (hover: none) {
+    main .category-card .choice img {
+        opacity: 0.8;
+        filter: saturate(1);
+    }
+}
+
 @media (max-width: 1000px) {
     main {
         padding: 24px 16px;
