@@ -44,6 +44,10 @@
         {
             "source": "/credits",
             "destination": "/src/pages/credits.html"
+        },
+        {
+            "source": "/mug",
+            "destination": "https://jacobstreams.store/products/shirley-awards-mug"
         }
     ]
 }
