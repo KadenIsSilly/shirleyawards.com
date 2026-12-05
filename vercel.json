@@ -1,5 +1,12 @@
 {
     "outputDirectory": ".",
+    "redirects": [
+        {
+            "source": "/mug",
+            "destination": "https://jacobstreams.store/products/shirley-awards-mug",
+            "permanent": true
+        }
+    ],
     "rewrites": [
         {
             "source": "/",
@@ -44,10 +51,6 @@
         {
             "source": "/credits",
             "destination": "/src/pages/credits.html"
-        },
-        {
-            "source": "/mug",
-            "destination": "https://jacobstreams.store/products/shirley-awards-mug"
         }
     ]
 }
