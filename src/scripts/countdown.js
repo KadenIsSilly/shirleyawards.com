@@ -1,5 +1,5 @@
-const openDate = new Date("2026-11-26T23:59:59Z").getTime();
-const date = new Date("2026-11-28T20:14:59Z").getTime();
+const closeDate = new Date("2026-12-12T23:59:59Z").getTime();
+const showDate = new Date("2026-12-26T17:59:59Z").getTime();
 
 const title = document.getElementById("title");
 const button = document.getElementById("button");
@@ -15,34 +15,39 @@ timer.style.display = "none";
 
 const update = () => {
     const now = new Date().getTime();
+    let distance;
 
-    if (now < openDate) return;
-
-    announcement.style.display = "none";
-    timer.style.display = "flex";
-    title.innerHTML = "VOTING OPENING IN";
-    button.style.display = "none";
-
-    const distance = date - now;
-
-    if (distance < 0) {
-        title.innerHTML = "VOTING IS NOW OPEN!";
+    if (now < closeDate) {
+        title.innerHTML = "VOTING CLOSES IN";
         button.style.display = "block";
-        timer.style.display = "none";
         button.textContent = "Vote Here";
         button.href = "/vote";
-        clearInterval(interval);
+        distance = closeDate - now;
+    } else if (now < showDate) {
+        title.innerHTML = "SHIRLEY AWARDS IN";
+        button.style.display = "none";
+        distance = showDate - now;
     } else {
-        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-        dayCount.innerHTML = days;
-        hourCount.innerHTML = hours;
-        minuteCount.innerHTML = minutes;
-        secondCount.innerHTML = seconds;
+        title.innerHTML = "THE SHIRLEY AWARDS ARE LIVE!";
+        timer.style.display = "none";
+        button.style.display = "block";
+        button.textContent = "Watch Here";
+        button.href = "https://www.twitch.tv/jacobstreams";
+        clearInterval(interval);
+        return;
     }
+
+    timer.style.display = "flex";
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    dayCount.innerHTML = days;
+    hourCount.innerHTML = hours;
+    minuteCount.innerHTML = minutes;
+    secondCount.innerHTML = seconds;
 }
 
 const interval = setInterval(update, 1000);

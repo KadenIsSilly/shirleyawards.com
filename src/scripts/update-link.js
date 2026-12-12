@@ -1,22 +1,15 @@
 (() => {
-    const date = new Date("2026-11-28T20:14:59Z").getTime();
+    const date = new Date("2026-12-10T23:59:59Z").getTime();
 
-    const text = document.getElementById("vote-link");
-    const categories = document.getElementById("categories-link");
+    const link = document.getElementById("vote-link");
+    const login = document.getElementById("login-link");
 
     const update = () => {
         const distance = date - new Date().getTime();
 
         if (distance < 0) {
-            const link = document.createElement("a");
-            link.id = "vote-link";
-            link.href = "/vote";
-            link.textContent = "VOTE";
-            text.replaceWith(link);
-
-            categories.style.display = "none";
-
-            clearInterval(interval);
+            link.style.display = "none";
+            login.style.display = "none";
         }
     }
 
