@@ -25,6 +25,14 @@
             "destination": "/src/pages/vote.html"
         },
         {
+            "source": "/gg",
+            "destination": "https://forms.gle/8kq7v6FaeEMmggBx7"
+        },
+        {
+            "source": "/goldenguesser",
+            "destination": "https://forms.gle/8kq7v6FaeEMmggBx7"
+        },
+        {
             "source": "/categories",
             "destination": "/src/pages/categories.html"
         },
