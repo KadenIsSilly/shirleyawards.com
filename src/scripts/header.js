@@ -8,12 +8,12 @@ function toggleMenu() {
     }
 }
 
-async function checkLogin() {
-    const res = await fetch("https://api.shirleyawards.com/me", { credentials: "include" });
+// async function checkLogin() {
+//     const res = await fetch("https://api.shirleyawards.com/me", { credentials: "include" });
 
-    if (res.ok) {
-        const user = await res.json();
+//     if (res.ok) {
+//         const user = await res.json();
 
-        document.getElementById("login-link").style.display = "none";
-    }
-} checkLogin();
+//         document.getElementById("login-link").style.display = "none";
+//     }
+// } checkLogin();
