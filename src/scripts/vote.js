@@ -152,7 +152,7 @@ async function loadVoting() {
 
     if (!user?.isAdmin) {
         if (now < openDate) {
-            description.textContent = "Voting opens on Nov 28th at 8pm GMT!";
+            description.textContent = "Voting opens on Dec 29th at 8pm GMT!";
             return;
         }
 
