@@ -1,5 +1,5 @@
-const openDate = new Date("2026-11-28T20:14:59Z").getTime();
-const closeDate = new Date("2026-12-12T23:59:59Z").getTime();
+const openDate = new Date("2026-12-29T20:00:00Z").getTime();
+const closeDate = new Date("2026-12-29T21:00:00Z").getTime();
 
 const api = "https://api.shirleyawards.com";
 
@@ -22,7 +22,8 @@ const descriptions = {
     "Best VIP": "The best very important chatter",
     "Best Mod": "Mods are the backbone of the chat and this person perfectly demonstrates that",
     "The One In A Million Chatter": "This person chats like no other",
-    "The GOAT Award": "This person is loved by everyone and is crucial in the community"
+    "The GOAT Award": "This person is loved by everyone and is crucial in the community",
+    "Best Presenter": "The best presenter at this year's show."
 };
 
 const description = document.getElementById("description");
