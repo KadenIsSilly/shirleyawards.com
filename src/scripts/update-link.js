@@ -1,5 +1,5 @@
-const nomOpenDate = new Date("2026-12-29T20:57:00Z").getTime();
-const nomCloseDate = new Date("2026-12-29T21:00:00Z").getTime();
+const nomOpenDate = new Date("2026-12-29T20:53:30Z").getTime();
+const nomCloseDate = new Date("2026-12-29T20:57:00Z").getTime();
 const ccOpenDate = new Date("2026-12-29T19:19:00Z").getTime();
 const ccCloseDate = new Date("2026-12-29T20:04:00Z").getTime();
 
