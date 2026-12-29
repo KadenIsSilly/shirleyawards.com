@@ -5,6 +5,31 @@
             "source": "/mug",
             "destination": "https://jacobstreams.store/products/shirley-awards-mug",
             "permanent": true
+        },
+        {
+            "source": "/nominate",
+            "destination": "/winners",
+            "permanent": false
+        },
+        {
+            "source": "/vote",
+            "destination": "/winners",
+            "permanent": false
+        },
+        {
+            "source": "/vote",
+            "destination": "/winners",
+            "permanent": false
+        },
+        {
+            "source": "/categories",
+            "destination": "/winners",
+            "permanent": false
+        },
+        {
+            "source": "/nominees",
+            "destination": "/winners",
+            "permanent": false
         }
     ],
     "rewrites": [
@@ -50,7 +75,7 @@
         },
         {
             "source": "/winners",
-            "destination": "/src/pages/winners-2025.html"
+            "destination": "/src/pages/winners-2026.html"
         },
         {
             "source": "/winners/2022",
@@ -67,6 +92,10 @@
         {
             "source": "/winners/2025",
             "destination": "/src/pages/winners-2025.html"
+        },
+        {
+            "source": "/winners/2026",
+            "destination": "/src/pages/winners-2026.html"
         },
         {
             "source": "/credits",
