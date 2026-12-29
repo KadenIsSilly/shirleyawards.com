@@ -1,5 +1,5 @@
-const openDate = new Date("2026-12-29T20:00:00Z").getTime();
-const closeDate = new Date("2026-12-29T21:00:00Z").getTime();
+const openDate = new Date("2026-12-29T19:19:00Z").getTime();
+const closeDate = new Date("2026-12-29T20:04:00Z").getTime();
 
 let user;
 
@@ -10,7 +10,7 @@ fetch("https://api.shirleyawards.com/me", { credentials: "include" })
 
         if (!user?.isAdmin) {
             if (now < openDate) {
-                document.getElementById("description").textContent = "Nominations open on Dec 29th at 8pm GMT!";
+                document.getElementById("description").textContent = "Nominations open soon!";
                 return;
             }
 
