@@ -180,6 +180,27 @@ main .bottom .status {
     color: var(--subtext);
 }
 
+main .bottom form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+main .bottom textarea {
+    width: 100%;
+    max-width: 500px;
+    height: 48px;
+    padding: 12px;
+    font: inherit;
+    color: var(--text);
+    background: var(--background);
+    border: var(--border) solid 1px;
+    border-radius: 12px;
+    box-shadow: #00000091 0 2px 8px 4px;
+    resize: none;
+}
+
 @media (hover: none) {
     main .category-card .choice img {
         opacity: 0.8;

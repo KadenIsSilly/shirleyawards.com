@@ -33,6 +33,14 @@
             "destination": "https://forms.gle/8kq7v6FaeEMmggBx7"
         },
         {
+            "source": "/cc",
+            "destination": "/src/pages/chats-choice.html"
+        },
+        {
+            "source": "/chatschoice",
+            "destination": "/src/pages/chats-choice.html"
+        },
+        {
             "source": "/categories",
             "destination": "/src/pages/categories.html"
         },
