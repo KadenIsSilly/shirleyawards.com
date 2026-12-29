@@ -50,7 +50,7 @@
         },
         {
             "source": "/winners",
-            "destination": "/src/pages/winners-2026.html"
+            "destination": "/src/pages/winners-2025.html"
         },
         {
             "source": "/winners/2022",
@@ -67,10 +67,6 @@
         {
             "source": "/winners/2025",
             "destination": "/src/pages/winners-2025.html"
-        },
-        {
-            "source": "/winners/2026",
-            "destination": "/src/pages/winners-2026.html"
         },
         {
             "source": "/credits",
