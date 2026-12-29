@@ -54,6 +54,7 @@ main .winner-card hr {
 
 main .winner-card .people {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 18px;
