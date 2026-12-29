@@ -1,5 +1,5 @@
 const openDate = new Date("2026-12-29T19:19:00Z").getTime();
-const closeDate = new Date("2026-12-29T20:04:00Z").getTime();
+const closeDate = new Date("2026-12-29T20:20:00Z").getTime();
 
 let user;
 
