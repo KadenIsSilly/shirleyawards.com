@@ -1,5 +1,5 @@
-const openDate = new Date("2026-12-29T20:37:00Z").getTime();
-const closeDate = new Date("2026-12-29T20:40:00Z").getTime();
+const openDate = new Date("2026-12-29T20:47:00Z").getTime();
+const closeDate = new Date("2026-12-29T20:50:00Z").getTime();
 
 const api = "https://api.shirleyawards.com";
 
