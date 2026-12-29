@@ -12,6 +12,7 @@ function updateLink() {
         link.href = "/cc";
         link.style.display = "";
     } else if (now >= nomOpenDate && now < nomCloseDate) {
+        link.innerHTML = "BEST PRESENTER"
         link.href = "/vote";
         link.style.display = "";
     } else {
