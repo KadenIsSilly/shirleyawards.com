@@ -28,6 +28,8 @@
 
         <link rel="stylesheet" href="/src/styles/main.css">
         <link rel="stylesheet" href="/src/styles/about.css">
+
+        <script src="https://cdn.jsdelivr.net/npm/@js-temporal/polyfill@0.5.1/dist/index.umd.js"></script>
     </head>
 
     <body>
@@ -66,7 +68,7 @@
                     <br>
                     <p>The Shirley Awards began in 2022 under the name The Silver Awards and has evolved every year. There are special surprises, announcements, guest presenters and more to look forward to!</p>
                     <br>
-                    <p>It awards community members and collaborators for a variety of things ranging from "One in a Million Chatter" to "Biggest Ragebaiter". There are 21 awards to be won, including awards for the community to vote on their favourite moments in Jacob's streams throughout the year.</p>
+                    <p>It awards community members and collaborators for a variety of things ranging from "One in a Million Chatter" to "Biggest Ragebaiter". There are 23 awards to be won, including awards for the community to vote on their favourite moments in Jacob's streams throughout the year.</p>
                 </div>
 
                 <img class="thumbnail" src="/src/assets/images/holding-award.png" alt="Jacob holding an award" draggable="false">
@@ -77,8 +79,8 @@
 
                 <section>
                     <p>Nominations open in November, allowing the community to nominate whoever they think deserves the accolades. With nominations open for a few weeks, there is ample time to consider every community member and place your nomination in before they close.</p>
-                    <p>This years nominations open on the 15th of November. At the end of the month, voting will commence, pitting the top 4 nominees in each category against each other. The person with the most votes will win, so don't forget to have your say!</p>
-                    <p>The Shirley Awards will then take place at the end of December, live on the JacobStreams Twitch & YouTube channels!</p>
+                    <p>Then at the end of November voting commences, pitting the top 4 nominees in each category against each other. The person with the most votes wins, so every vote counts!</p>
+                    <p>The Shirley Awards then takes place at the end of December, live on the JacobStreams Twitch & YouTube channels!</p>
                 </section>
             </section>
 
@@ -90,7 +92,7 @@
                 <div class="info">
                     <h2 class="title">About The Host</h2>
 
-                    <p>JacobStreams is a content creator and video editor from the UK. He has been streaming for over 5 years and has a passion for creating live events like <a href="https://jacobstreams.com/events#goat-games" target="_blank" rel="noopener" style="text-decoration: underline;">The GOAT Games</a> and <a href="https://jacobstreams.com/events#jacob-jackpots" target="_blank" rel="noopener" style="text-decoration: underline;">Jacob Jackpots</a>. He loves to stream Just Chatting and ocassionally plays games like Minecraft and Poppy Playtime.</p>
+                    <p>JacobStreams is a content creator and video editor from the UK. He <span id="stream-age"></span> has a passion for creating live events like <a href="https://jacobstreams.com/events#goat-games" target="_blank" rel="noopener" style="text-decoration: underline;">The GOAT Games</a> and <a href="https://jacobstreams.com/events#jacob-jackpots" target="_blank" rel="noopener" style="text-decoration: underline;">Jacob Jackpots</a>. He loves to stream Just Chatting and ocassionally plays games like Minecraft and Poppy Playtime.</p>
                 </div>
             </section>
 
@@ -98,7 +100,7 @@
                 <h2 class="title">About The Red Carpet Hosts</h2>
 
                 <section class="info">
-                    <p>This year for the first time we are doing a red carpet pre-show hosted by Heartsaved & EricaMoon. Two chatters who ran the modcast in this years subathon!</p>
+                    <p>For the first time, in 2026 The Shirley Awards was proceeded by a red carpet pre-show! It was hosted by Heartsaved & EricaMoon, two chatters who have run the modcast in multiple of Jacob's marathon streams.</p>
                     <p style="font-size: 14px; font-weight: 400;"><i>Their views do not represent that of The Shirley Awards or that of JacobStreams. Anything they say they are to be held liable for and should not reflect the opinion of JacobStreams Inc.</i></p>
                 </section>
             </section>
@@ -106,7 +108,13 @@
             <section class="last-show">
                 <h1 class="main-title">Last Years Show</h1>
 
-                <iframe id="shirleyawards-embed" width="560" height="315" src="https://www.youtube.com/embed/PMsFHp-Lr6k?si=alR-ht1he5FtodwK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe id="shirleyawards-embed" width="560" height="315" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </section>
+
+            <section class="last-show">
+                <h1 class="main-title">Last Years Pre-Show</h1>
+
+                <iframe id="preshow-embed" width="560" height="315" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </section>
         </main>
 
@@ -134,6 +142,7 @@
         <script src="/src/scripts/header.js"></script>
         <script src="/src/scripts/jacob-clicker.js"></script>
         <script src="/src/scripts/auto-update-vod.js"></script>
+        <script src="/src/scripts/update-streamage.js"></script>
         <script src="/src/scripts/current-year.js"></script>
     </body>
 </html>
